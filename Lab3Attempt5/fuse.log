@@ -1,0 +1,202 @@
+Determining compilation order of HDL files
+Analyzing Verilog file small_fifo.v
+WARNING:HDLCompiler:693 - "small_fifo.v" Line 36. Parameter declaration becomes
+   local in small_fifo with formal parameter declaration list
+Analyzing Verilog file busmerge.v
+Analyzing Verilog file generic_regs.v
+WARNING:HDLCompiler:870 - "generic_regs.v" Line 160. Use of undefined macro
+   LOG2_FUNC
+Analyzing Verilog file fallthrough_small_fifo_v2.v
+Analyzing Verilog file ids_sim.v
+WARNING:HDLCompiler:693 - "ids_sim.v" Line 92. Parameter declaration becomes
+   local in ids_sim with formal parameter declaration list
+WARNING:HDLCompiler:693 - "ids_sim.v" Line 93. Parameter declaration becomes
+   local in ids_sim with formal parameter declaration list
+WARNING:HDLCompiler:693 - "ids_sim.v" Line 94. Parameter declaration becomes
+   local in ids_sim with formal parameter declaration list
+Analyzing Verilog file C:/Xilinx/10.1/ISE/verilog/src/glbl.v
+Analyzing VHDL file comparator.vhf
+Restoring VHDL parse-tree ieee.std_logic_1164 from
+c:/xilinx/10.1/ise/vhdl/hdp/nt/ieee/std_logic_1164.vdb
+Restoring VHDL parse-tree std.standard from
+c:/xilinx/10.1/ise/vhdl/hdp/nt/std/standard.vdb
+Restoring VHDL parse-tree ieee.numeric_std from
+c:/xilinx/10.1/ise/vhdl/hdp/nt/ieee/numeric_std.vdb
+Restoring VHDL parse-tree unisim.vcomponents from
+c:/xilinx/10.1/ise/vhdl/hdp/nt/unisim/unisim.vdbl
+Analyzing VHDL file wordmatch.vhf
+Analyzing VHDL file reg9B.vhf
+Analyzing VHDL file dualportmem.vhd
+Restoring VHDL parse-tree xilinxcorelib.blk_mem_gen_v2_7 from
+c:/xilinx/10.1/ise/vhdl/hdp/nt/xilinxcorelib/xilinxcorelib.vdbl
+Restoring VHDL parse-tree std.textio from
+c:/xilinx/10.1/ise/vhdl/hdp/nt/std/textio.vdb
+Restoring VHDL parse-tree ieee.std_logic_arith from
+c:/xilinx/10.1/ise/vhdl/hdp/nt/ieee/std_logic_arith.vdb
+Restoring VHDL parse-tree ieee.std_logic_unsigned from
+c:/xilinx/10.1/ise/vhdl/hdp/nt/ieee/std_logic_unsigned.vdb
+Restoring VHDL parse-tree ieee.std_logic_textio from
+c:/xilinx/10.1/ise/vhdl/hdp/nt/ieee/std_logic_textio.vdb
+Analyzing VHDL file dropfifo.vhf
+Analyzing VHDL file detect7B.vhf
+Analyzing VHDL file ids_tb.vhw
+Saving VHDL parse-tree work.and7_hxilinx_comparator into
+c:/labs/lab3attempt5/isim/work/and7_hxilinx_comparator.vdb
+Saving VHDL parse-tree work.comp8_muser_comparator into
+c:/labs/lab3attempt5/isim/work/comp8_muser_comparator.vdb
+Saving VHDL parse-tree work.comparator into
+c:/labs/lab3attempt5/isim/work/comparator.vdb
+Saving VHDL parse-tree work.or8_hxilinx_wordmatch into
+c:/labs/lab3attempt5/isim/work/or8_hxilinx_wordmatch.vdb
+Saving VHDL parse-tree work.wordmatch into
+c:/labs/lab3attempt5/isim/work/wordmatch.vdb
+Saving VHDL parse-tree work.fd16ce_hxilinx_reg9b into
+c:/labs/lab3attempt5/isim/work/fd16ce_hxilinx_reg9b.vdb
+Saving VHDL parse-tree work.fd8ce_hxilinx_reg9b into
+c:/labs/lab3attempt5/isim/work/fd8ce_hxilinx_reg9b.vdb
+Saving VHDL parse-tree work.reg9b into c:/labs/lab3attempt5/isim/work/reg9b.vdb
+Saving VHDL parse-tree work.dualportmem into
+c:/labs/lab3attempt5/isim/work/dualportmem.vdb
+Saving VHDL parse-tree work.fd8ce_hxilinx_dropfifo into
+c:/labs/lab3attempt5/isim/work/fd8ce_hxilinx_dropfifo.vdb
+Saving VHDL parse-tree work.cb8cle_hxilinx_dropfifo into
+c:/labs/lab3attempt5/isim/work/cb8cle_hxilinx_dropfifo.vdb
+Saving VHDL parse-tree work.cb8ce_hxilinx_dropfifo into
+c:/labs/lab3attempt5/isim/work/cb8ce_hxilinx_dropfifo.vdb
+Saving VHDL parse-tree work.comp8_muser_dropfifo into
+c:/labs/lab3attempt5/isim/work/comp8_muser_dropfifo.vdb
+Saving VHDL parse-tree work.dropfifo into
+c:/labs/lab3attempt5/isim/work/dropfifo.vdb
+Saving VHDL parse-tree work.detect7b into
+c:/labs/lab3attempt5/isim/work/detect7b.vdb
+Saving VHDL parse-tree work.ids_tb into
+c:/labs/lab3attempt5/isim/work/ids_tb.vdb
+Starting static elaboration
+WARNING:HDLCompiler:597 - "fallthrough_small_fifo_v2.v" Line 41. Module
+   small_fifo does not have a parameter named PROG_FULL_THRESHOLD
+WARNING:HDLCompiler:746 - "N:/K.31/rtf/vhdl/src/ieee/numeric_std.vhd" Line 867.
+   Range is empty (null range)
+WARNING:HDLCompiler:746 - "N:/K.31/rtf/vhdl/src/ieee/numeric_std.vhd" Line 868.
+   Range is empty (null range)
+Restoring VHDL parse-tree unisim.and4 from
+c:/xilinx/10.1/ise/vhdl/hdp/nt/unisim/unisim.vdbl
+Restoring VHDL parse-tree unisim.xnor2 from
+c:/xilinx/10.1/ise/vhdl/hdp/nt/unisim/unisim.vdbl
+Restoring VHDL parse-tree unisim.and2 from
+c:/xilinx/10.1/ise/vhdl/hdp/nt/unisim/unisim.vdbl
+Restoring VHDL parse-tree unisim.or2b1 from
+c:/xilinx/10.1/ise/vhdl/hdp/nt/unisim/unisim.vdbl
+Restoring VHDL parse-tree unisim.fd from
+c:/xilinx/10.1/ise/vhdl/hdp/nt/unisim/unisim.vdbl
+Restoring VHDL parse-tree unisim.fdce from
+c:/xilinx/10.1/ise/vhdl/hdp/nt/unisim/unisim.vdbl
+Restoring VHDL parse-tree unisim.and3b1 from
+c:/xilinx/10.1/ise/vhdl/hdp/nt/unisim/unisim.vdbl
+WARNING:HDLCompiler:918 - "detect7B.vhf" Line 128. Size mismatch in mixed
+   language port association, verilog port da
+WARNING:HDLCompiler:919 - "ids_sim.v" Line 127. Size mismatch in mixed language
+   port association, vhdl port ce
+Restoring VHDL parse-tree unisim.or2 from
+c:/xilinx/10.1/ise/vhdl/hdp/nt/unisim/unisim.vdbl
+Restoring VHDL parse-tree unisim.and2b1 from
+c:/xilinx/10.1/ise/vhdl/hdp/nt/unisim/unisim.vdbl
+Restoring VHDL parse-tree unisim.and3b2 from
+c:/xilinx/10.1/ise/vhdl/hdp/nt/unisim/unisim.vdbl
+Restoring VHDL parse-tree unisim.fdc from
+c:/xilinx/10.1/ise/vhdl/hdp/nt/unisim/unisim.vdbl
+Restoring VHDL parse-tree unisim.vcc from
+c:/xilinx/10.1/ise/vhdl/hdp/nt/unisim/unisim.vdbl
+WARNING:HDLCompiler:321 -
+   "K:/IP0_K.14/env/Databases/ip/export/rtf/vhdl/src/XilinxCoreLib/BLK_MEM_GEN_V
+   2_7.vhd" Line 428. Comparison between unequal length arrays always returns
+   FALSE
+WARNING:HDLCompiler:321 -
+   "K:/IP0_K.14/env/Databases/ip/export/rtf/vhdl/src/XilinxCoreLib/BLK_MEM_GEN_V
+   2_7.vhd" Line 682. Comparison between unequal length arrays always returns
+   FALSE
+Restoring VHDL parse-tree xilinxcorelib.blk_mem_gen_v2_7_output_stage from
+c:/xilinx/10.1/ise/vhdl/hdp/nt/xilinxcorelib/xilinxcorelib.vdbl
+WARNING:HDLCompiler:321 -
+   "K:/IP0_K.14/env/Databases/ip/export/rtf/vhdl/src/XilinxCoreLib/BLK_MEM_GEN_V
+   2_7.vhd" Line 141. Comparison between unequal length arrays always returns
+   FALSE
+WARNING:HDLCompiler:746 -
+   "K:/IP0_K.14/env/Databases/ip/export/rtf/vhdl/src/XilinxCoreLib/BLK_MEM_GEN_V
+   2_7.vhd" Line 159. Range is empty (null range)
+WARNING:HDLCompiler:919 - "ids_sim.v" Line 138. Size mismatch in mixed language
+   port association, vhdl port clk
+WARNING:HDLCompiler:559 - "generic_regs.v" Line 248. Instantiating unknown
+   module generic_sw_regs
+WARNING:HDLCompiler:559 - "generic_regs.v" Line 289. Instantiating unknown
+   module generic_hw_regs
+WARNING:HDLCompiler:1016 - "ids_sim.v" Line 112. Port prog_full is not connected
+   to this instance
+WARNING:HDLCompiler:189 - "ids_sim.v" Line 180. Actual bit length 96 differs
+   from formal bit length 48 for port software_regs
+WARNING:HDLCompiler:189 - "ids_sim.v" Line 183. Actual bit length 32 differs
+   from formal bit length 16 for port hardware_regs
+WARNING:HDLCompiler:918 - "ids_tb.vhw" Line 86. Size mismatch in mixed language
+   port association, verilog port in_data
+Completed static elaboration
+Fuse Memory Usage: 62344 Kb
+Fuse CPU Usage: 1437 ms
+Using precompiled package standard from library std
+Using precompiled package textio from library std
+Using precompiled package std_logic_1164 from library ieee
+Using precompiled package std_logic_textio from library ieee
+Using precompiled package std_logic_arith from library ieee
+Using precompiled package std_logic_unsigned from library ieee
+Using precompiled package numeric_std from library ieee
+Compiling module glbl
+Compiling module small_fifo(WIDTH=72,MAX_DEPTH_BI...
+Compiling module fallthrough_small_fifo(WIDTH=72,...
+Compiling module busmerge
+Compiling module generic_regs(UDP_REG_SRC_WIDTH=2...
+Compiling module ids_sim
+Compiling package vcomponents
+Compiling architecture and4_v of entity and4 [and4_default]
+Compiling architecture xnor2_v of entity xnor2 [xnor2_default]
+Compiling architecture and2_v of entity and2 [and2_default]
+Compiling architecture behavioral of entity comp8_muser_comparator
+[comp8_muser_comparator_default]
+Compiling architecture or2b1_v of entity or2b1 [or2b1_default]
+Compiling architecture and7_hxilinx_comparator_v of entity
+and7_hxilinx_comparator [and7_hxilinx_comparator_default]
+Compiling architecture behavioral of entity comparator [comparator_default]
+Compiling architecture or8_hxilinx_wordmatch_v of entity or8_hxilinx_wordmatch
+[or8_hxilinx_wordmatch_default]
+Compiling architecture behavioral of entity wordmatch [wordmatch_default]
+Compiling architecture fd_v of entity fd [\FD('0')\]
+Compiling architecture fdce_v of entity fdce [\FDCE('0')\]
+Compiling architecture and3b1_v of entity and3b1 [and3b1_default]
+Compiling architecture behavioral of entity fd16ce_hxilinx_reg9b
+[fd16ce_hxilinx_reg9b_default]
+Compiling architecture behavioral of entity fd8ce_hxilinx_reg9b
+[fd8ce_hxilinx_reg9b_default]
+Compiling architecture behavioral of entity reg9b [reg9b_default]
+Compiling architecture behavioral of entity detect7b
+Compiling architecture behavioral of entity fd8ce_hxilinx_dropfifo
+[fd8ce_hxilinx_dropfifo_default]
+Compiling architecture or2_v of entity or2 [or2_default]
+Compiling architecture behavioral of entity comp8_muser_dropfifo
+[comp8_muser_dropfifo_default]
+Compiling architecture and2b1_v of entity and2b1 [and2b1_default]
+Compiling architecture and3b2_v of entity and3b2 [and3b2_default]
+Compiling architecture behavioral of entity cb8cle_hxilinx_dropfifo
+[cb8cle_hxilinx_dropfifo_default]
+Compiling architecture behavioral of entity cb8ce_hxilinx_dropfifo
+[cb8ce_hxilinx_dropfifo_default]
+Compiling architecture fdc_v of entity fdc [\FDC('0')\]
+Compiling architecture vcc_v of entity vcc [vcc_default]
+Compiling architecture behavioral of entity blk_mem_gen_v2_7_output_stage
+[\BLK_MEM_GEN_V2_7_output_stage(7...]
+Compiling architecture behavioral of entity blk_mem_gen_v2_7
+[\BLK_MEM_GEN_V2_7(8,8,1,9,0,"0",...]
+Compiling architecture dualportmem_a of entity dualportmem [dualportmem_default]
+Compiling architecture behavioral of entity dropfifo
+Compiling architecture testbench_arch of entity ids_tb
+Compiled 67 VHDL Units
+Compiled 6 Verilog Units
+Built simulation executable ids_tb_isim_beh.exe
+Fuse Memory Usage: 64652 Kb
+Fuse CPU Usage: 2811 ms

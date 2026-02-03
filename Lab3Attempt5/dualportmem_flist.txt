@@ -1,0 +1,12 @@
+# Output products list for <dualportmem>
+dualportmem.asy
+dualportmem.ngc
+dualportmem.sym
+dualportmem.v
+dualportmem.veo
+dualportmem.vhd
+dualportmem.vho
+dualportmem.xco
+dualportmem_blk_mem_gen_v2_7_xst_1.ngc_xst.xrpt
+dualportmem_flist.txt
+dualportmem_xmdf.tcl

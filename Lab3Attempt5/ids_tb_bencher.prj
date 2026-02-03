@@ -1,0 +1,12 @@
+vhdl work "comparator.vhf"
+vhdl work "wordmatch.vhf"
+verilog work "small_fifo.v"
+vhdl work "reg9B.vhf"
+vhdl work "dualportmem.vhd"
+verilog work "busmerge.v"
+verilog work "generic_regs.v"
+verilog work "fallthrough_small_fifo_v2.v"
+vhdl work "dropfifo.vhf"
+vhdl work "detect7B.vhf"
+verilog work "ids_sim.v"
+verilog work C:/Xilinx/10.1/ISE/verilog/src/glbl.v

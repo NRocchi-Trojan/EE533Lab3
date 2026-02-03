@@ -1,0 +1,53 @@
+Command line:
+   ./ids_tb_isim_beh.exe
+     -intstyle  ise
+     -ipchost  localhost
+     -ipcport  1031
+WARNING:Simulator:16 - For instance UUT/module_regs/, width 48 of formal port
+   software_regs is not equal to width 96 of actual.
+WARNING:Simulator:679 -  For instance UUT/module_regs/, width 16 of formal port
+   hardware_regs is not equal to width 32 of actual variable matches. 
+
+Mon Feb 02 20:53:40 2026
+
+Total Line Count : 677
+
+ Elaboration Time: 0.203125 sec
+
+ Current Memory Usage: 154.288 Meg
+
+ Total Signals          : 3688
+ Total Nets             : 21893
+ Total Signal Drivers   : 859
+ Total Blocks           : 820
+ Total Primitive Blocks : 735
+ Total Processes        : 860
+ Total Traceable Variables  : 237
+ Total Scalar Nets and Variables : 25129
+ntrace select -o on -n /ids_tb/in_data 
+ntrace select -o on -n /ids_tb/in_ctrl 
+ntrace select -o on -n /ids_tb/in_wr 
+ntrace select -o on -n /ids_tb/in_rdy 
+ntrace select -o on -n /ids_tb/out_data 
+ntrace select -o on -n /ids_tb/out_ctrl 
+ntrace select -o on -n /ids_tb/out_wr 
+ntrace select -o on -n /ids_tb/out_rdy 
+ntrace select -o on -n /ids_tb/reg_req_in 
+ntrace select -o on -n /ids_tb/reg_ack_in 
+ntrace select -o on -n /ids_tb/reg_rd_wr_l_in 
+ntrace select -o on -n /ids_tb/reg_addr_in 
+ntrace select -o on -n /ids_tb/reg_data_in 
+ntrace select -o on -n /ids_tb/reg_src_in 
+ntrace select -o on -n /ids_tb/reg_req_out 
+ntrace select -o on -n /ids_tb/reg_ack_out 
+ntrace select -o on -n /ids_tb/reg_rd_wr_l_out 
+ntrace select -o on -n /ids_tb/reg_addr_out 
+ntrace select -o on -n /ids_tb/reg_data_out 
+ntrace select -o on -n /ids_tb/reg_src_out 
+ntrace select -o on -n /ids_tb/reset 
+ntrace select -o on -n /ids_tb/clk 
+ntrace start 
+isimrun 1000 ns 
+Simulator is doing circuit initialization process.
+Finished circuit initialization process.
+isimrun 12 us 
